@@ -14,7 +14,7 @@
 ### 엔드포인트
 
 ```
-POST https://api.officewave.co.kr/api/v1/hooks/{token}/notifications
+POST https://jiran-api.officewave.co.kr/api/v1/hooks/{token}/notifications
 ```
 
 ### 인증 방식
@@ -297,7 +297,7 @@ Content-Type: application/json
 ```bash
 # .env (officemfa-backend)
 NOTIFICATION_ENABLED=true
-MESSENGER_WEBHOOK_URL=https://api.officewave.co.kr/api/v1/hooks/{발급받은토큰}/notifications
+MESSENGER_WEBHOOK_URL=https://jiran-api.officewave.co.kr/api/v1/hooks/{발급받은토큰}/notifications
 ```
 
 > `MESSENGER_API_KEY`는 불필요 — URL 자체에 토큰 포함
